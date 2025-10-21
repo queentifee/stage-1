@@ -26,7 +26,7 @@ exports.createString = (req, res) => {
 exports.getString = (req, res) => {
     const { string_value } = req.params;
     const found = strings.find((s) => s.value === string_value);
-    if (!found) return res.status(404).json({ error: "String not found oo" });
+    if (!found) return res.status(404).json({ error: "String not found" });
   res.status(200).json(found);
 }
 
